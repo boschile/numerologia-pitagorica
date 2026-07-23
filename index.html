@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubra seu bloqueio mental com dinheiro usando numerologia pitagórica">
+  <meta property="og:title" content="Teste: Qual é seu bloqueio mental com dinheiro?">
+  <meta property="og:description" content="Descubra em 2 minutos o que te impede de poupar para a aposentadoria">
+  <meta property="og:image" content="https://via.placeholder.com/1200x630/2d5016/ffffff?text=Numerologia+Pitagorica">
+
+  <title>Numerologia Pitagórica - Independência Financeira</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+  <!-- CONTAINER PRINCIPAL -->
+  <div class="container">
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="logo">
+        <span class="logo-icon">✨</span>
+        <h1>Numerologia Pitagórica</h1>
+        <p class="tagline">Descubra seu bloqueio mental com dinheiro</p>
+      </div>
+    </header>
+
+    <!-- SECTION: QUIZ -->
+    <section id="quiz-section" class="section active">
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+
+      <div class="quiz-container">
+        <h2 id="question-text" class="question-text"></h2>
+        <p class="question-counter"><span id="current-question">1</span> de 8</p>
+
+        <!-- Inputs dinâmicos serão renderizados aqui -->
+        <div id="question-input" class="question-input"></div>
+
+        <div class="button-group">
+          <button id="prev-btn" class="btn btn-secondary" style="display: none;">← Voltar</button>
+          <button id="next-btn" class="btn btn-primary">Próxima →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: RESULTADO -->
+    <section id="result-section" class="section">
+      <div class="result-card">
+        <h2 id="result-title" class="result-title"></h2>
+        <p id="result-description" class="result-description"></p>
+
+        <div class="affirmations-container">
+          <h3>Suas 3 Afirmações Personalizadas</h3>
+          <div id="affirmations-list" class="affirmations-list"></div>
+          <button id="download-pdf-btn" class="btn btn-secondary">📥 Baixar Afirmações em PDF</button>
+        </div>
+
+        <div class="hope-message">
+          <h3>✨ Mensagem de Esperança</h3>
+          <p id="hope-text"></p>
+        </div>
+      </div>
+
+      <button id="continue-btn" class="btn btn-primary btn-large">Continuar para Próxima Etapa →</button>
+    </section>
+
+    <!-- SECTION: FORMULÁRIO FINAL -->
+    <section id="form-section" class="section">
+      <div class="form-container">
+        <h2>Finalize Seu Perfil</h2>
+        <p class="form-subtitle">Enviaremos suas afirmações + próximos passos por WhatsApp</p>
+
+        <form id="capture-form">
+          <!-- Nome -->
+          <div class="form-group">
+            <label for="name">Nome Completo *</label>
+            <input type="text" id="name" name="name" required placeholder="Seu nome">
+          </div>
+
+          <!-- WhatsApp -->
+          <div class="form-group">
+            <label for="whatsapp">WhatsApp (com DDD) *</label>
+            <input type="tel" id="whatsapp" name="whatsapp" required placeholder="(11) 98765-4321">
+          </div>
+
+          <!-- Email (opcional) -->
+          <div class="form-group">
+            <label for="email">Email (opcional)</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com">
+          </div>
+
+          <!-- Renda -->
+          <div class="form-group">
+            <label for="income">Qual sua renda mensal aproximada? *</label>
+            <select id="income" name="income" required>
+              <option value="">Selecione...</option>
+              <option value="sem-poupanca">Sem poupança (< R$ 3 mil)</option>
+              <option value="ate-500">Até R$ 500/mês para poupar (R$ 3-7 mil)</option>
+              <option value="acima-500">Acima de R$ 500/mês (> R$ 7 mil)</option>
+            </select>
+          </div>
+
+          <!-- Quiz Data (hidden) -->
+          <input type="hidden" id="quiz-data" name="quiz-data">
+
+          <!-- Checkbox consentimento -->
+          <div class="form-group checkbox">
+            <input type="checkbox" id="consent" name="consent" required>
+            <label for="consent">Concordo em receber mensagens de acompanhamento</label>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-large">Receber Afirmações por WhatsApp 🚀</button>
+        </form>
+
+        <p class="form-footer">
+          Seus dados são privados. Nunca compartilharemos com terceiros.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION: SUCESSO -->
+    <section id="success-section" class="section">
+      <div class="success-container">
+        <div class="success-icon">✅</div>
+        <h2>Pronto!</h2>
+        <p>Você receberá suas afirmações no WhatsApp em breve.</p>
+
+        <div class="next-steps">
+          <h3>Próximos Passos:</h3>
+          <ol>
+            <li>📱 Receba suas afirmações personalizadas</li>
+            <li>🎯 Identifique seus padrões de comportamento</li>
+            <li>💬 Agende uma consulta gratuita</li>
+          </ol>
+        </div>
+
+        <a href="https://wa.me/YOUR_WHATSAPP_NUMBER?text=Ol%C3%A1%2C%20vim%20do%20teste%20de%20numerologia%20e%20gostaria%20de%20saber%20mais%20sobre%20consultoria"
+           class="btn btn-primary" target="_blank">
+          Ir para WhatsApp →
+        </a>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
